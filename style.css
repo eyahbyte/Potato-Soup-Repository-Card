@@ -1,0 +1,71 @@
+body {
+    background-color:rgb(228, 227, 203);
+    margin: 50px auto;
+    width: 65%;
+    font-family: sans-serif;
+}
+
+h1 {
+    font-family: Quintessential, serif;
+    font-size: 48px;
+    font-weight: bold;
+    color: rgb(178, 150, 38);
+    text-align: center;
+    letter-spacing: 2px;
+}
+
+hr {
+    width: 90%;
+    margin: 15px auto;
+    border: none;
+    border-top: 3px solid rgb(113, 14, 3);
+}
+
+.recipe-card {
+    width: 90%;
+    background-color: white;
+    padding: 40px;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    align-self: center;
+    border-radius: 50px;
+    overflow: hidden;
+}
+
+ul, ol {
+    margin-top: 10px;
+    padding-left: 25px;
+    line-height: 1.2;
+}
+
+li {
+    font-size: 18px;
+    margin-bottom: 5px;
+    color: rgb(85, 79, 79);
+}
+
+.main-image {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    border-radius: 25px;
+
+}
+
+.list-container {
+    display: flex;
+    justify-content: [space-between];
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-right: 50px;
+}
+
+.ingredient-col, .instructions-col {
+    width: 48%;
+}
+
+h2 {
+    color: rgb(113, 14, 3);
+}
